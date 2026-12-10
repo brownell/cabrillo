@@ -392,6 +392,25 @@ FREQ_RANGES = {'1800': (1800, 2000),
                '432': (420000, 450000),
                '902': (902000, 928000)}
 
+'''
+    From the Cabrillo specification https://wwrof.org/cabrillo/cabrillo-qso-data/,
+    the following frequency ranges are used to
+    determine the band for a QSO.  The Cabrillo specification does not define
+    the band for all frequency ranges.
+    1800 or actual frequency in kHz
+    3500 or actual frequency in kHz
+    7000 or actual frequency in kHz
+    14000 or actual frequency in kHz
+    21000 or actual frequency in kHz
+    28000 or actual frequency in kHz
+    50
+    70
+    144
+    222
+    432
+    902
+    1.2G
+'''
 FREQ_RANGES_BAND = {
                '160': (1800, 2000),
                '80': (3500, 4000),
@@ -400,9 +419,14 @@ FREQ_RANGES_BAND = {
                '15': (21000, 21450),
                '10': (28000, 29700),
                '6': (50000, 54000),
+               '6': (50, 50),
                '2': (144000, 148000),
+               '2': (144, 144),
                '1.25': (222000, 225000),
-               '0.7': (222000, 225),
+               '1.25': (222, 222),
+               '0.7': (222000, 225000),
+               '0.7': (222, 222),
                '0.33': (420000, 450000),
+               '0.33': (420, 432),
                '0.23': (1240000, 1295000),
-               '2': (143, 145)}
+               }
