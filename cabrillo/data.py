@@ -411,6 +411,7 @@ FREQ_RANGES = {'1800': (1800, 2000),
     902
     1.2G
 '''
+## TODO fix this Dictionary to have unique keys.  The Cabrillo specification does not define the band for all frequency ranges.
 FREQ_RANGES_BAND = {
                '160': (1800, 2000),
                '80': (3500, 4000),
